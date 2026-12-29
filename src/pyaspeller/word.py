@@ -34,7 +34,7 @@ class Word:
     def answer(self) -> list[dict]:
         if self._answer is None:
             self._answer = self._spell_text(self.text)
-        return self._answer  # type: ignore
+        return self._answer
 
     @property
     def correct(self) -> bool:
