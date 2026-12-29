@@ -39,7 +39,7 @@ class YandexSpeller(Speller):
         encoding: str | None = None,
     ) -> None:
         self._lang: list[str] = []
-        self.lang = lang or self._supported_langs  # type: ignore
+        self.lang = lang or self._supported_langs
 
         if format_text == "auto" or not format_text:
             self._format = "plain"

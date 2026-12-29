@@ -14,14 +14,13 @@ JOBS ?= 4
 init:
 	uv sync
 
-lint: ruff mypy
+lint: ruff ty
 
 ruff:
 	uv run ruff check $(CODE)
 
-mypy:
-	uv run mypy --install-types --non-interactive \
-	--explicit-package-bases --namespace-packages --check-untyped-defs $(CODE)
+ty:
+	uv run ty check $(CODE)
 
 pytest-lint:
 	uv run pytest --dead-fixtures --dup-fixtures $(CODE)

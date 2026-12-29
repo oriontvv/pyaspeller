@@ -12,7 +12,7 @@ import requests
 
 from pyaspeller.errors import BadArgumentError, EncodingError
 
-_subs = {
+_subs: dict[str, str] = {
     "\r\n": "\n",  # Fix Windows
     "\r": "\n",  # Fix MacOS
     "\n+": "\n",  # Repeat line ends
