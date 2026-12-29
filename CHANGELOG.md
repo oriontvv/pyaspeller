@@ -6,7 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 ## [Unreleased]
-- Use ty instead of mypy
+### Added
+- Add python 3.14, 3.15 to ci, drop support until 3.10
+- Migrate from mypy to ty
 
 
 ## [2.0.2] - 2025-01-02

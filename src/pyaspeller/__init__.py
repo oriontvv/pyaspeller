@@ -1,6 +1,7 @@
 """
 Init module of pyaspeller package
 """
+
 import importlib.metadata
 import logging
 from argparse import ArgumentParser, Namespace
@@ -9,7 +10,7 @@ from .speller import Speller  # noqa
 from .word import Word  # noqa
 from .yandex_speller import YandexSpeller  # noqa
 
-__version__ = importlib.metadata.version("pyaspeller")
+__version__: str = importlib.metadata.version("pyaspeller")
 __all__ = ["main"]
 
 
@@ -141,6 +142,6 @@ def main() -> None:  # "pragma: no cover",
 
     speller = _create_speller(args)
 
-    result = speller.spelled(args.text_or_path_or_url)
+    result: str = speller.spelled(args.text_or_path_or_url)
     if result:
         print(result)
